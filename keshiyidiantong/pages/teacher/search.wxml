@@ -1,0 +1,65 @@
+<view class="container">
+  <view class="card search-card">
+    <view class="back-btn" bindtap="goBack">← 返回首页</view>
+    <text class="search-title">查询课时量</text>
+    <input 
+      class="input search-input" 
+      placeholder="请输入姓名进行搜索" 
+      value="{{searchName}}"
+      bindinput="onSearchInput"
+      confirm-type="search"
+      bindconfirm="handleSearch"
+    />
+    <view class="btn-primary" bindtap="handleSearch">
+      <text>🔍 搜索</text>
+    </view>
+  </view>
+
+  <view class="card" wx:if="{{teacherInfo}}">
+    <view class="result-header">
+      <text class="result-title">查询结果</text>
+      <view class="status-badge" wx:if="{{teacherInfo.confirmed}}">
+        ✅ 已确认
+      </view>
+      <view class="status-badge pending" wx:else>
+        ⏳ 待确认
+      </view>
+    </view>
+    
+    <view class="info-item">
+      <text class="info-label">姓名</text>
+      <text class="info-value">{{teacherInfo.name}}</text>
+    </view>
+    
+    <view class="info-item highlight">
+      <text class="info-label">课时量</text>
+      <text class="info-value hours">{{teacherInfo.hours}} 课时</text>
+    </view>
+
+    <view class="confirm-section" wx:if="{{!teacherInfo.confirmed}}">
+      <text class="confirm-tip">请核对您的课时量是否正确</text>
+      <view class="btn-primary confirm-btn" bindtap="confirmHours">
+        <text>✓ 确认无误</text>
+      </view>
+    </view>
+
+    <view class="confirmed-section" wx:else>
+      <text class="confirmed-text">✓ 您已确认，确认时间：{{formatTime(teacherInfo.confirmTime)}}</text>
+    </view>
+  </view>
+
+  <view class="card empty-card" wx:if="{{searchName && !teacherInfo && searched}}">
+    <text class="empty-icon">🔍</text>
+    <text class="empty-text">未找到 "{{searchName}}" 的信息</text>
+    <text class="empty-hint">请检查姓名是否正确</text>
+  </view>
+
+  <view class="card tips-card">
+    <text class="tips-title">💡 使用提示</text>
+    <view class="tips-list">
+      <text class="tip-item">• 输入姓名后点击搜索或按回车键</text>
+      <text class="tip-item">• 核对课时量后点击确认按钮</text>
+      <text class="tip-item">• 确认后无法修改，请仔细核对</text>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,143 @@
+.upload-card {
+  text-align: center;
+}
+
+.back-btn {
+  text-align: left;
+  font-size: 28rpx;
+  color: #1989fa;
+  margin-bottom: 20rpx;
+}
+
+.upload-title {
+  display: block;
+  font-size: 36rpx;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 12rpx;
+}
+
+.upload-desc {
+  display: block;
+  font-size: 26rpx;
+  color: #999;
+  margin-bottom: 30rpx;
+}
+
+.upload-area {
+  border: 2rpx dashed #ddd;
+  border-radius: 16rpx;
+  padding: 60rpx 30rpx;
+  transition: all 0.3s ease;
+}
+
+.upload-area:active {
+  border-color: #1989fa;
+  background: #f0f7ff;
+}
+
+.upload-icon {
+  font-size: 80rpx;
+  margin-bottom: 20rpx;
+}
+
+.upload-text {
+  display: block;
+  font-size: 30rpx;
+  color: #333;
+  margin-bottom: 8rpx;
+}
+
+.upload-hint {
+  display: block;
+  font-size: 24rpx;
+  color: #999;
+}
+
+.upload-btn {
+  margin-top: 30rpx;
+}
+
+.section-header {
+  margin-bottom: 20rpx;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333;
+}
+
+.menu-list {
+  border-radius: 12rpx;
+  overflow: hidden;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  padding: 28rpx;
+  background: #f8f9fa;
+  border-bottom: 1rpx solid #e9ecef;
+  transition: all 0.3s ease;
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.menu-item:active {
+  background: #e9ecef;
+}
+
+.menu-icon {
+  font-size: 48rpx;
+  margin-right: 24rpx;
+}
+
+.menu-content {
+  flex: 1;
+}
+
+.menu-name {
+  display: block;
+  font-size: 32rpx;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 6rpx;
+}
+
+.menu-desc {
+  display: block;
+  font-size: 24rpx;
+  color: #999;
+}
+
+.menu-arrow {
+  font-size: 40rpx;
+  color: #ccc;
+}
+
+.tips-card {
+  background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+  border: 1rpx solid #90caf9;
+}
+
+.tips-title {
+  display: block;
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #1565c0;
+  margin-bottom: 20rpx;
+}
+
+.tips-content {
+  padding-left: 20rpx;
+}
+
+.tip-line {
+  display: block;
+  font-size: 28rpx;
+  color: #1976d2;
+  line-height: 2;
+}

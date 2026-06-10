@@ -1,0 +1,70 @@
+<view class="container">
+  <view class="card stats-summary">
+    <view class="back-btn" bindtap="goBack">← 返回</view>
+    <text class="summary-title">📊 统计概览</text>
+    <view class="summary-grid">
+      <view class="summary-item">
+        <text class="summary-value">{{stats.total}}</text>
+        <text class="summary-label">总人数</text>
+      </view>
+      <view class="summary-item success">
+        <text class="summary-value">{{stats.confirmed}}</text>
+        <text class="summary-label">已确认</text>
+      </view>
+      <view class="summary-item warning">
+        <text class="summary-value">{{stats.unconfirmed}}</text>
+        <text class="summary-label">待确认</text>
+      </view>
+      <view class="summary-item highlight">
+        <text class="summary-value">{{Math.round(stats.confirmed / stats.total * 100) || 0}}%</text>
+        <text class="summary-label">完成率</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="tabs">
+      <view 
+        class="tab-item {{activeTab === 'all' ? 'active' : ''}}" 
+        bindtap="setTab('all')"
+      >
+        全部
+      </view>
+      <view 
+        class="tab-item {{activeTab === 'confirmed' ? 'active' : ''}}" 
+        bindtap="setTab('confirmed')"
+      >
+        已确认
+      </view>
+      <view 
+        class="tab-item {{activeTab === 'unconfirmed' ? 'active' : ''}}" 
+        bindtap="setTab('unconfirmed')"
+      >
+        待确认
+      </view>
+    </view>
+
+    <scroll-view class="list-scroll" scroll-y>
+      <view class="teacher-list">
+        <view class="teacher-item" wx:for="{{filteredList}}" wx:key="_id">
+          <view class="teacher-info">
+            <text class="teacher-name">{{item.name}}</text>
+            <text class="teacher-hours">{{item.hours}} 课时</text>
+          </view>
+          <view class="teacher-status" wx:if="{{item.confirmed}}">
+            <text class="status-text success">✓ 已确认</text>
+            <text class="confirm-time">{{formatTime(item.confirmTime)}}</text>
+          </view>
+          <view class="teacher-status" wx:else>
+            <text class="status-text pending">⏳ 待确认</text>
+          </view>
+        </view>
+      </view>
+
+      <view class="empty-state" wx:if="{{filteredList.length === 0}}">
+        <text class="empty-icon">📭</text>
+        <text class="empty-text">暂无数据</text>
+      </view>
+    </scroll-view>
+  </view>
+</view>

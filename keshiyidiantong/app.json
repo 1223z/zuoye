@@ -1,0 +1,15 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/teacher/search",
+    "pages/admin/upload",
+    "pages/admin/stats"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarTitleText": "课时量核对系统",
+    "navigationBarBackgroundColor": "#1989fa",
+    "navigationBarTextStyle": "white"
+  },
+  "cloud": true
+}

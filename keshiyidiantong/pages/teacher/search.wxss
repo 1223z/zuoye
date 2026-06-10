@@ -1,0 +1,162 @@
+.search-card {
+  text-align: center;
+}
+
+.back-btn {
+  text-align: left;
+  font-size: 28rpx;
+  color: #1989fa;
+  margin-bottom: 20rpx;
+}
+
+.search-title {
+  display: block;
+  font-size: 36rpx;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 30rpx;
+}
+
+.search-input {
+  text-align: center;
+}
+
+.result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30rpx;
+}
+
+.result-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333;
+}
+
+.status-badge {
+  background: #e8f5e9;
+  color: #2e7d32;
+  padding: 8rpx 20rpx;
+  border-radius: 20rpx;
+  font-size: 24rpx;
+}
+
+.status-badge.pending {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24rpx 0;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+
+.info-item:last-of-type {
+  border-bottom: none;
+}
+
+.info-item.highlight {
+  background: linear-gradient(135deg, #e3f2fd 0%, #e8f5e9 100%);
+  margin: 20rpx -30rpx;
+  padding: 30rpx;
+  border-radius: 12rpx;
+}
+
+.info-label {
+  font-size: 30rpx;
+  color: #666;
+}
+
+.info-value {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333;
+}
+
+.info-value.hours {
+  font-size: 48rpx;
+  color: #1989fa;
+}
+
+.confirm-section {
+  margin-top: 30rpx;
+  padding-top: 30rpx;
+  border-top: 1rpx solid #f0f0f0;
+}
+
+.confirm-tip {
+  display: block;
+  font-size: 28rpx;
+  color: #ff976a;
+  text-align: center;
+  margin-bottom: 20rpx;
+}
+
+.confirm-btn {
+  background: linear-gradient(135deg, #07c160 0%, #10b981 100%);
+}
+
+.confirmed-section {
+  margin-top: 30rpx;
+  padding: 20rpx;
+  background: #e8f5e9;
+  border-radius: 12rpx;
+  text-align: center;
+}
+
+.confirmed-text {
+  font-size: 28rpx;
+  color: #2e7d32;
+}
+
+.empty-card {
+  text-align: center;
+  padding: 60rpx 30rpx;
+}
+
+.empty-icon {
+  display: block;
+  font-size: 80rpx;
+  margin-bottom: 20rpx;
+}
+
+.empty-text {
+  display: block;
+  font-size: 32rpx;
+  color: #666;
+  margin-bottom: 12rpx;
+}
+
+.empty-hint {
+  display: block;
+  font-size: 26rpx;
+  color: #999;
+}
+
+.tips-card {
+  background: linear-gradient(135deg, #fffde7 0%, #fff9c4 100%);
+  border: 1rpx solid #fff176;
+}
+
+.tips-title {
+  display: block;
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #f57f17;
+  margin-bottom: 20rpx;
+}
+
+.tips-list {
+  padding-left: 20rpx;
+}
+
+.tip-item {
+  display: block;
+  font-size: 28rpx;
+  color: #8d6e63;
+  line-height: 1.8;
+}

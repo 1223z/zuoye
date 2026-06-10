@@ -1,0 +1,47 @@
+<view class="container">
+  <view class="card welcome-card">
+    <view class="logo">
+      <text class="logo-icon">📊</text>
+    </view>
+    <text class="title">课时量核对系统</text>
+    <text class="subtitle">教师课时数据管理与确认</text>
+  </view>
+
+  <view class="card">
+    <text class="section-title">选择角色</text>
+    <view class="role-list">
+      <view class="role-item" bindtap="goToTeacher">
+        <view class="role-icon teacher-icon">👨‍🏫</view>
+        <text class="role-name">教师端</text>
+        <text class="role-desc">查询并确认课时量</text>
+      </view>
+      <view class="role-item" bindtap="goToAdmin">
+        <view class="role-icon admin-icon">👩‍💼</view>
+        <text class="role-name">管理员端</text>
+        <text class="role-desc">上传数据查看统计</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="card stats-card">
+    <text class="section-title">当前统计</text>
+    <view class="stats-row">
+      <view class="stat-item">
+        <text class="stat-value">{{stats.total}}</text>
+        <text class="stat-label">总人数</text>
+      </view>
+      <view class="stat-item success">
+        <text class="stat-value">{{stats.confirmed}}</text>
+        <text class="stat-label">已确认</text>
+      </view>
+      <view class="stat-item warning">
+        <text class="stat-value">{{stats.unconfirmed}}</text>
+        <text class="stat-label">待确认</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="footer">
+    <text class="copyright">© 2024 课时量核对系统</text>
+  </view>
+</view>

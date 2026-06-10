@@ -1,0 +1,117 @@
+.welcome-card {
+  text-align: center;
+  padding: 60rpx 30rpx;
+}
+
+.logo {
+  margin-bottom: 30rpx;
+}
+
+.logo-icon {
+  font-size: 120rpx;
+}
+
+.title {
+  display: block;
+  font-size: 48rpx;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 16rpx;
+}
+
+.subtitle {
+  display: block;
+  font-size: 28rpx;
+  color: #999;
+}
+
+.section-title {
+  display: block;
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 30rpx;
+}
+
+.role-list {
+  display: flex;
+  gap: 24rpx;
+}
+
+.role-item {
+  flex: 1;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-radius: 16rpx;
+  padding: 40rpx 20rpx;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.role-item:active {
+  transform: scale(0.96);
+  opacity: 0.8;
+}
+
+.role-icon {
+  font-size: 64rpx;
+  margin-bottom: 16rpx;
+}
+
+.role-name {
+  display: block;
+  font-size: 32rpx;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 8rpx;
+}
+
+.role-desc {
+  display: block;
+  font-size: 24rpx;
+  color: #999;
+}
+
+.stats-card {
+  padding: 30rpx;
+}
+
+.stats-row {
+  display: flex;
+  justify-content: space-around;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-item .stat-value {
+  display: block;
+  font-size: 56rpx;
+  font-weight: 700;
+  color: #333;
+}
+
+.stat-item.success .stat-value {
+  color: #07c160;
+}
+
+.stat-item.warning .stat-value {
+  color: #ff976a;
+}
+
+.stat-label {
+  display: block;
+  font-size: 26rpx;
+  color: #999;
+  margin-top: 8rpx;
+}
+
+.footer {
+  text-align: center;
+  padding: 40rpx 0 60rpx;
+}
+
+.copyright {
+  font-size: 24rpx;
+  color: #ccc;
+}
